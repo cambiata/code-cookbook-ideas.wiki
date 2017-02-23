@@ -12,8 +12,8 @@ Checking the installed Haxe and Neko versions
 Brief info about what you need to get up and running with the different platforms -> Links to [Target platforms](Target platforms)
 
 ## The anatomy of .hxml files
-Examples of typical .hxml-files
-Listing of all .hxml commands -> Link to haxe.org?
+* Examples of typical .hxml-files
+* Listing of all .hxml commands -> Link to haxe.org?
 
 ## The Haxe language
 Links to haxe.org
