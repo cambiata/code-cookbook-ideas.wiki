@@ -7,7 +7,8 @@
 * UFront client side
 etc...
 
-# Isomorphic solutions - same code on server and client
+# Isomorphic Haxe 
+Same code on server and client
 * Andreas's Mithril stuff
 
 # Haxe on the server side 
