@@ -20,5 +20,6 @@ Brief info about what you need to get up and running with the different platform
 * Examples of typical .hxml-files
 * Listing of all .hxml commands -> Link to haxe.org?
 
+LOTS of great stuff created by Sven Bergström, for example https://notes.underscorediscovery.com/haxe-entry-point/
 
 
