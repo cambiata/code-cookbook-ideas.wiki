@@ -1,4 +1,4 @@
-Cookbook home page
+# Cookbook home page
 
 
 * Getting started with Haxe
