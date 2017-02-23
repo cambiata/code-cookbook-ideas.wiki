@@ -6,7 +6,7 @@ Links to http://haxe.org/documentation/introduction/
 ## Haxe in 15 mins
 * Link to [Haxe in 15 mins](https://learnxinyminutes.com/docs/haxe/)
 
-
+## The Haxe language
 * LOTS of great stuff created by Sven Bergström, for example 
 * https://notes.underscorediscovery.com/haxe-from-1000ft/
 * https://notes.underscorediscovery.com/haxe-entry-point/
