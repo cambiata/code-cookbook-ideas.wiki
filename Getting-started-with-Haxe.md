@@ -11,8 +11,10 @@
 * [Game development](Game development)
 * [Desktop applications](Desktop applications)
 
-## Editors and IDEs
+## Editing, debugging and profiling Haxe
 * Links to info about editors and IDEs
+* Links and information about debugging Haxe
+* Links to info about Jeff's Haxe-Telemetry stuff
 
 ## Target platform specific setups
 Brief info about what you need to get up and running with the different platforms -> Links to [Target platforms](Target platforms)
