@@ -8,6 +8,7 @@
 
 ## NodeJS
 * LOTS of great stuff on Mathijs's NodeJS pages 
+* http://matthijskamstra.github.io/haxenode/
 
 ## C++
 * LOTS of great stuff on Sven Bergström's pages
