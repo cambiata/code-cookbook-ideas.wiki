@@ -9,6 +9,7 @@
 ## Create with Haxe
 * [Web development](Web development)
 * [Game development](Game development)
+* [Mobile apps](Mobile apps)
 * [Desktop applications](Desktop applications)
 
 ## Editing, debugging and profiling Haxe
