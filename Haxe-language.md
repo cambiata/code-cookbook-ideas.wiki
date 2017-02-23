@@ -14,5 +14,3 @@
 ## Haxe gotchas
 * Collection of quirks and gotchas that we stumble upon... and their solutions!
 * Collection of "things I wish I had known when I started coding in Haxe"...
-
-## Todays Haxe Cookook contents
