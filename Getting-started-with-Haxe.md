@@ -2,7 +2,7 @@
 * Links to http://haxe.org/download/
 * Checking the installed Haxe and Neko versions
 
-## The Haxe language
+## Learning Haxe
 * Links to haxe.org
 * Read more about the Haxe language here
 
