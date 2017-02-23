@@ -6,3 +6,5 @@ Four "entrances" added to the Code Cookbok front page:
 * [Target platforms](Target-platforms)
 * [Haxe language](Haxe language)
 * [Libraries](Libraries)
+
+![Code Cookbook front](https://github.com/cambiata/code-cookbook-ideas/blob/master/code-entrances.png)
