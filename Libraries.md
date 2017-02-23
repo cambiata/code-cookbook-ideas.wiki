@@ -6,6 +6,8 @@
 
 # Library highlights
 
+Brief explanation of great libraries and links to their home pages
+
 ## OpenFL
 
 ## Kah
