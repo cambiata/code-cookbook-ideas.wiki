@@ -4,7 +4,9 @@
 
 ## The Haxe language
 * Links to haxe.org
-* LOTS of great stuff created by Sven Bergström, for example https://notes.underscorediscovery.com/haxe-entry-point/
+* LOTS of great stuff created by Sven Bergström, for example 
+* https://notes.underscorediscovery.com/haxe-from-1000ft/
+* https://notes.underscorediscovery.com/haxe-entry-point/
 
 ## What do you want to create?
 * [Web development](Web development)
