@@ -1,7 +1,9 @@
 ## Installing Haxe
-Links to http://haxe.org/download/
+* Links to http://haxe.org/download/
+* Checking the installed Haxe and Neko versions
 
-Checking the installed Haxe and Neko versions
+## The Haxe language
+* Links to haxe.org
 
 ## What do you want to create?
 * [Web development](Web development)
@@ -15,6 +17,5 @@ Brief info about what you need to get up and running with the different platform
 * Examples of typical .hxml-files
 * Listing of all .hxml commands -> Link to haxe.org?
 
-## The Haxe language
-Links to haxe.org
+
 
