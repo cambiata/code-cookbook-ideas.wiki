@@ -6,7 +6,7 @@
 * Links to haxe.org
 * Read more about the Haxe language here
 
-## What do you want to create?
+## Create with Haxe
 * [Web development](Web development)
 * [Game development](Game development)
 * [Desktop applications](Desktop applications)
