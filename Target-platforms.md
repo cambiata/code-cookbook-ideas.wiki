@@ -12,6 +12,8 @@
 ## C++
 * LOTS of great stuff on Sven Bergström's pages
 * https://github.com/snowkit/hxcpp-guide
+* Links to Hugh's WWX talks
+* Links to Rob Dangerous stuff
 
 ## Php
 * LOTS of great stuff on Mathijs's Php pages 
