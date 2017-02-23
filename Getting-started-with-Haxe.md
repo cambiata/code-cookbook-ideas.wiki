@@ -3,8 +3,8 @@
 * Checking the installed Haxe and Neko versions
 
 ## Learning Haxe
-* Links to haxe.org
-* Read more about the Haxe language here
+* Read more about the [Haxe language](Haxe language here) 
+* Read more about the [target platforms](Target platforms here) 
 
 ## Create with Haxe
 * [Web development](Web development)
