@@ -16,6 +16,9 @@
 * Links to Hugh's WWX talks
 * Links to Rob Dangerous stuff
 
+## Flash/Actionscript 3
+* [AS3 Developer Guide](http://www.openfl.org/archive/developer/documentation/actionscript-developers/)
+
 ## Php
 * LOTS of great stuff on Mathijs's Php pages 
 
