@@ -4,7 +4,12 @@
 Links to http://haxe.org/documentation/introduction/
 
 ## Haxe in 15 mins
-Link to [Haxe in 15 mins](https://learnxinyminutes.com/docs/haxe/)
+* Link to [Haxe in 15 mins](https://learnxinyminutes.com/docs/haxe/)
+
+
+* LOTS of great stuff created by Sven Bergström, for example 
+* https://notes.underscorediscovery.com/haxe-from-1000ft/
+* https://notes.underscorediscovery.com/haxe-entry-point/
 
 ## Haxe gotchas
 Collection of quirks and gotchas that we stumble upon... and their solutions!
