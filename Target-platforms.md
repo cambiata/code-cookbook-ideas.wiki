@@ -3,13 +3,16 @@
 ## --interp
 
 ## Javascript
-* Link to Mathijs's javasript pages http://matthijskamstra.github.io/haxejs/
+* LOTS of great stuff on Mathijs's javasript pages 
+* http://matthijskamstra.github.io/haxejs/
 
 ## NodeJS
-* Link to Mathijs's NodeJS pages http://matthijskamstra.github.io/haxejs/
+* LOTS of great stuff on Mathijs's NodeJS pages 
+* http://matthijskamstra.github.io/haxejs/
 
 ## C++
-* Link to Sven's C
+* LOTS of great stuff on Sven Bergström's pages
+* https://github.com/snowkit/hxcpp-guide
 
 ## Php
 
