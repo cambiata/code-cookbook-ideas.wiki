@@ -2,6 +2,6 @@
 
 
 * [Getting started with Haxe](Getting started with Haxe)
-* Target platforms
-* Haxe language
-* Libraries
+* [Target platforms](Target-platforms)
+* [Haxe language](Haxe language)
+* [Libraries](Libraries)
