@@ -8,14 +8,15 @@
 
 ## NodeJS
 * LOTS of great stuff on Mathijs's NodeJS pages 
-* http://matthijskamstra.github.io/haxejs/
 
 ## C++
 * LOTS of great stuff on Sven Bergström's pages
 * https://github.com/snowkit/hxcpp-guide
 
 ## Php
+* LOTS of great stuff on Mathijs's Php pages 
 
-## C#
+## C Sharp
+I could contribute here...
 
 etc...
