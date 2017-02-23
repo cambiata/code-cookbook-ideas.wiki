@@ -10,6 +10,9 @@
 * [Game development](Game development)
 * [Desktop applications](Desktop applications)
 
+## Editors and IDEs
+* Links to info about editors and IDEs
+
 ## Target platform specific setups
 Brief info about what you need to get up and running with the different platforms -> Links to [Target platforms](Target platforms)
 
