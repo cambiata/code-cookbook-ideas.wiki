@@ -12,6 +12,7 @@ Links to http://haxe.org/documentation/introduction/
 * https://notes.underscorediscovery.com/haxe-entry-point/
 
 ## Haxe gotchas
-Collection of quirks and gotchas that we stumble upon... and their solutions!
+* Collection of quirks and gotchas that we stumble upon... and their solutions!
+* Collection of "things I wish I had known when I started coding in Haxe"...
 
 ## Todays Haxe Cookook contents
