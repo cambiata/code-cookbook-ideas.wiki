@@ -1,7 +1,7 @@
 ## Game development with Haxe
 
 * OpenFL
-* Snow
+* Snow/Luxe
 * Heaps - Northgard etc
 * Kah 
 * Unity - Caue's stuff
