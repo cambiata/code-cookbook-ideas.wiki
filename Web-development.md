@@ -3,7 +3,9 @@
 * Haxe and plain vanilla JS
 * Philipe's and Kevin's Haxe-React stuff
 * Andreas's Mithril stuff
+* Juraj's Tink/Coconut stuff
 * Franco's Doom stuff
+* Ben's Monsoon
 * UFront client side
 
 etc...
