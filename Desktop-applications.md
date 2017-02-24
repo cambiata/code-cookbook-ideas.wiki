@@ -1,8 +1,18 @@
 Desktop applications with Haxe
 
-* HaxeUI - Ian's stuff
-* StablexUI - Alexander's stuff
+# Desktop target platforms
+## Electron
 * Electron - Franco's and Tong's stuff
-* C Sharp - Valentin's stuff
+
+## C++
+
+## C Sharp
+* Valentin's stuff
+
+## Java 
 
 etc...
+
+# GUI libraries
+* HaxeUI - Ian's stuff
+* StablexUI - Alexander's stuff
