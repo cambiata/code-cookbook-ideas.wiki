@@ -21,8 +21,9 @@
 Brief info about what you need to get up and running with the different platforms -> Links to [Target platforms](Target platforms)
 
 ## The anatomy of .hxml files
-* Examples of typical .hxml-files
+* Matt Tuttle article http://matttuttle.com/2015/06/hxml-overview/
 * Listing of all .hxml commands -> Link to haxe.org?
+
 
 LOTS of great stuff created by Sven Bergström, for example https://notes.underscorediscovery.com/haxe-entry-point/
 
