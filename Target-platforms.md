@@ -13,6 +13,7 @@
 * https://github.com/snowkit/hxcpp-guide
 * Links to Hugh's WWX talks
 * Links to Rob Dangerous stuff
+* Matt Tuttle article http://matttuttle.com/2015/07/hxcpp-build-xml/
 
 ## Neko
 
